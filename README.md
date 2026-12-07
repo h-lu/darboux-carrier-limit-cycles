@@ -2,7 +2,9 @@
 
 Haibo Lu · Shanghai Institute of Technology
 
-[Paper PDF](manuscript/main.pdf) · [TeX source](manuscript/main.tex) · [Reproduction guide](verification/README.md) · [Degree-by-degree results](verification/results/degrees.csv)
+[Paper PDF](manuscript/main.pdf) · [TeX source](manuscript/main.tex) · [Reproduction guide](verification/README.md) · [Degree-by-degree results](verification/results/degrees.csv) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24575121)
+
+**Main result:** weighted Darboux grids improve the leading coefficient of a constructive $D^2(\log D)^2$ lower bound for coexisting hyperbolic limit cycles in one field of degree at most $D$.
 
 ## Main result
 
